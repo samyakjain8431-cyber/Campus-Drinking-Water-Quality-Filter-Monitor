@@ -1,0 +1,895 @@
+{
+  "coolers": [
+    {
+      "id": "cooler-a-gf",
+      "name": "Hostel Block A – Ground Floor",
+      "location": "Block A, Ground Lobby",
+      "capacityLph": 60,
+      "lastServicedAt": "2026-11-27T13:06:54.856Z"
+    },
+    {
+      "id": "cooler-a-2f",
+      "name": "Hostel Block A – 2nd Floor",
+      "location": "Block A, 2nd Floor Corridor",
+      "capacityLph": 40,
+      "lastServicedAt": "2026-10-24T13:06:54.856Z"
+    },
+    {
+      "id": "cooler-b-gf",
+      "name": "Hostel Block B – Ground Floor",
+      "location": "Block B, Ground Lobby",
+      "capacityLph": 60,
+      "lastServicedAt": "2026-12-01T13:06:54.856Z"
+    },
+    {
+      "id": "cooler-mess",
+      "name": "Mess Hall Cooler",
+      "location": "Central Dining Hall",
+      "capacityLph": 120,
+      "lastServicedAt": "2026-10-08T13:06:54.856Z"
+    }
+  ],
+  "readings": [
+    {
+      "id": "rd-1",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 112,
+      "turbidityNtu": 0.6,
+      "status": "green",
+      "recordedAt": "2026-12-08T13:06:54.856Z"
+    },
+    {
+      "id": "rd-2",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 123,
+      "turbidityNtu": 0.6,
+      "status": "green",
+      "recordedAt": "2026-12-08T14:06:54.856Z"
+    },
+    {
+      "id": "rd-3",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 131,
+      "turbidityNtu": 0.5,
+      "status": "green",
+      "recordedAt": "2026-12-08T15:06:54.856Z"
+    },
+    {
+      "id": "rd-4",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 126,
+      "turbidityNtu": 0.4,
+      "status": "green",
+      "recordedAt": "2026-12-08T16:06:54.856Z"
+    },
+    {
+      "id": "rd-5",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 124,
+      "turbidityNtu": 0.5,
+      "status": "green",
+      "recordedAt": "2026-12-08T17:06:54.856Z"
+    },
+    {
+      "id": "rd-6",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 120,
+      "turbidityNtu": 0.6,
+      "status": "green",
+      "recordedAt": "2026-12-08T18:06:54.856Z"
+    },
+    {
+      "id": "rd-7",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 106,
+      "turbidityNtu": 0.6,
+      "status": "green",
+      "recordedAt": "2026-12-08T19:06:54.856Z"
+    },
+    {
+      "id": "rd-8",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 103,
+      "turbidityNtu": 0.6,
+      "status": "green",
+      "recordedAt": "2026-12-08T20:06:54.856Z"
+    },
+    {
+      "id": "rd-9",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 104,
+      "turbidityNtu": 0.5,
+      "status": "green",
+      "recordedAt": "2026-12-08T21:06:54.856Z"
+    },
+    {
+      "id": "rd-10",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 101,
+      "turbidityNtu": 0.4,
+      "status": "green",
+      "recordedAt": "2026-12-08T22:06:54.856Z"
+    },
+    {
+      "id": "rd-11",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 111,
+      "turbidityNtu": 0.4,
+      "status": "green",
+      "recordedAt": "2026-12-08T23:06:54.856Z"
+    },
+    {
+      "id": "rd-12",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 122,
+      "turbidityNtu": 0.5,
+      "status": "green",
+      "recordedAt": "2026-12-09T00:06:54.856Z"
+    },
+    {
+      "id": "rd-13",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 123,
+      "turbidityNtu": 0.6,
+      "status": "green",
+      "recordedAt": "2026-12-09T01:06:54.856Z"
+    },
+    {
+      "id": "rd-14",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 129,
+      "turbidityNtu": 0.6,
+      "status": "green",
+      "recordedAt": "2026-12-09T02:06:54.856Z"
+    },
+    {
+      "id": "rd-15",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 130,
+      "turbidityNtu": 0.5,
+      "status": "green",
+      "recordedAt": "2026-12-09T03:06:54.856Z"
+    },
+    {
+      "id": "rd-16",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 118,
+      "turbidityNtu": 0.4,
+      "status": "green",
+      "recordedAt": "2026-12-09T04:06:54.856Z"
+    },
+    {
+      "id": "rd-17",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 113,
+      "turbidityNtu": 0.4,
+      "status": "green",
+      "recordedAt": "2026-12-09T05:06:54.856Z"
+    },
+    {
+      "id": "rd-18",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 108,
+      "turbidityNtu": 0.5,
+      "status": "green",
+      "recordedAt": "2026-12-09T06:06:54.856Z"
+    },
+    {
+      "id": "rd-19",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 98,
+      "turbidityNtu": 0.6,
+      "status": "green",
+      "recordedAt": "2026-12-09T07:06:54.856Z"
+    },
+    {
+      "id": "rd-20",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 102,
+      "turbidityNtu": 0.6,
+      "status": "green",
+      "recordedAt": "2026-12-09T08:06:54.856Z"
+    },
+    {
+      "id": "rd-21",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 110,
+      "turbidityNtu": 0.6,
+      "status": "green",
+      "recordedAt": "2026-12-09T09:06:54.856Z"
+    },
+    {
+      "id": "rd-22",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 112,
+      "turbidityNtu": 0.5,
+      "status": "green",
+      "recordedAt": "2026-12-09T10:06:54.856Z"
+    },
+    {
+      "id": "rd-23",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 123,
+      "turbidityNtu": 0.4,
+      "status": "green",
+      "recordedAt": "2026-12-09T11:06:54.856Z"
+    },
+    {
+      "id": "rd-24",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 131,
+      "turbidityNtu": 0.5,
+      "status": "green",
+      "recordedAt": "2026-12-09T12:06:54.856Z"
+    },
+    {
+      "id": "rd-25",
+      "coolerId": "cooler-a-gf",
+      "tdsPpm": 126,
+      "turbidityNtu": 0.6,
+      "status": "green",
+      "recordedAt": "2026-12-09T13:06:54.856Z"
+    },
+    {
+      "id": "rd-26",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 245,
+      "turbidityNtu": 0.8,
+      "status": "green",
+      "recordedAt": "2026-12-08T13:06:54.856Z"
+    },
+    {
+      "id": "rd-27",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 249,
+      "turbidityNtu": 0.9,
+      "status": "green",
+      "recordedAt": "2026-12-08T14:06:54.856Z"
+    },
+    {
+      "id": "rd-28",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 253,
+      "turbidityNtu": 1,
+      "status": "green",
+      "recordedAt": "2026-12-08T15:06:54.856Z"
+    },
+    {
+      "id": "rd-29",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 257,
+      "turbidityNtu": 1,
+      "status": "green",
+      "recordedAt": "2026-12-08T16:06:54.856Z"
+    },
+    {
+      "id": "rd-30",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 261,
+      "turbidityNtu": 0.8,
+      "status": "green",
+      "recordedAt": "2026-12-08T17:06:54.856Z"
+    },
+    {
+      "id": "rd-31",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 265,
+      "turbidityNtu": 0.9,
+      "status": "green",
+      "recordedAt": "2026-12-08T18:06:54.856Z"
+    },
+    {
+      "id": "rd-32",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 269,
+      "turbidityNtu": 1,
+      "status": "green",
+      "recordedAt": "2026-12-08T19:06:54.856Z"
+    },
+    {
+      "id": "rd-33",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 273,
+      "turbidityNtu": 1,
+      "status": "green",
+      "recordedAt": "2026-12-08T20:06:54.856Z"
+    },
+    {
+      "id": "rd-34",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 277,
+      "turbidityNtu": 0.8,
+      "status": "green",
+      "recordedAt": "2026-12-08T21:06:54.856Z"
+    },
+    {
+      "id": "rd-35",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 281,
+      "turbidityNtu": 0.9,
+      "status": "green",
+      "recordedAt": "2026-12-08T22:06:54.856Z"
+    },
+    {
+      "id": "rd-36",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 285,
+      "turbidityNtu": 1,
+      "status": "green",
+      "recordedAt": "2026-12-08T23:06:54.856Z"
+    },
+    {
+      "id": "rd-37",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 289,
+      "turbidityNtu": 1,
+      "status": "green",
+      "recordedAt": "2026-12-09T00:06:54.856Z"
+    },
+    {
+      "id": "rd-38",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 293,
+      "turbidityNtu": 0.8,
+      "status": "green",
+      "recordedAt": "2026-12-09T01:06:54.856Z"
+    },
+    {
+      "id": "rd-39",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 297,
+      "turbidityNtu": 0.9,
+      "status": "green",
+      "recordedAt": "2026-12-09T02:06:54.856Z"
+    },
+    {
+      "id": "rd-40",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 301,
+      "turbidityNtu": 1,
+      "status": "yellow",
+      "recordedAt": "2026-12-09T03:06:54.856Z"
+    },
+    {
+      "id": "rd-41",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 305,
+      "turbidityNtu": 1,
+      "status": "yellow",
+      "recordedAt": "2026-12-09T04:06:54.856Z"
+    },
+    {
+      "id": "rd-42",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 335,
+      "turbidityNtu": 1.3,
+      "status": "yellow",
+      "recordedAt": "2026-12-09T05:06:54.856Z"
+    },
+    {
+      "id": "rd-43",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 342,
+      "turbidityNtu": 1.4,
+      "status": "yellow",
+      "recordedAt": "2026-12-09T06:06:54.856Z"
+    },
+    {
+      "id": "rd-44",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 349,
+      "turbidityNtu": 1.5,
+      "status": "yellow",
+      "recordedAt": "2026-12-09T07:06:54.856Z"
+    },
+    {
+      "id": "rd-45",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 356,
+      "turbidityNtu": 1.6,
+      "status": "yellow",
+      "recordedAt": "2026-12-09T08:06:54.856Z"
+    },
+    {
+      "id": "rd-46",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 363,
+      "turbidityNtu": 1.7,
+      "status": "yellow",
+      "recordedAt": "2026-12-09T09:06:54.856Z"
+    },
+    {
+      "id": "rd-47",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 370,
+      "turbidityNtu": 1.8,
+      "status": "yellow",
+      "recordedAt": "2026-12-09T10:06:54.856Z"
+    },
+    {
+      "id": "rd-48",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 377,
+      "turbidityNtu": 1.9,
+      "status": "yellow",
+      "recordedAt": "2026-12-09T11:06:54.856Z"
+    },
+    {
+      "id": "rd-49",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 384,
+      "turbidityNtu": 2,
+      "status": "yellow",
+      "recordedAt": "2026-12-09T12:06:54.856Z"
+    },
+    {
+      "id": "rd-50",
+      "coolerId": "cooler-a-2f",
+      "tdsPpm": 391,
+      "turbidityNtu": 2.1,
+      "status": "yellow",
+      "recordedAt": "2026-12-09T13:06:54.856Z"
+    },
+    {
+      "id": "rd-51",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 154,
+      "turbidityNtu": 0.5,
+      "status": "green",
+      "recordedAt": "2026-12-08T13:06:54.856Z"
+    },
+    {
+      "id": "rd-52",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 152,
+      "turbidityNtu": 0.5,
+      "status": "green",
+      "recordedAt": "2026-12-08T14:06:54.856Z"
+    },
+    {
+      "id": "rd-53",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 148,
+      "turbidityNtu": 0.6,
+      "status": "green",
+      "recordedAt": "2026-12-08T15:06:54.856Z"
+    },
+    {
+      "id": "rd-54",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 142,
+      "turbidityNtu": 0.7,
+      "status": "green",
+      "recordedAt": "2026-12-08T16:06:54.856Z"
+    },
+    {
+      "id": "rd-55",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 134,
+      "turbidityNtu": 0.7,
+      "status": "green",
+      "recordedAt": "2026-12-08T17:06:54.856Z"
+    },
+    {
+      "id": "rd-56",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 128,
+      "turbidityNtu": 0.7,
+      "status": "green",
+      "recordedAt": "2026-12-08T18:06:54.856Z"
+    },
+    {
+      "id": "rd-57",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 124,
+      "turbidityNtu": 0.6,
+      "status": "green",
+      "recordedAt": "2026-12-08T19:06:54.856Z"
+    },
+    {
+      "id": "rd-58",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 122,
+      "turbidityNtu": 0.5,
+      "status": "green",
+      "recordedAt": "2026-12-08T20:06:54.856Z"
+    },
+    {
+      "id": "rd-59",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 124,
+      "turbidityNtu": 0.5,
+      "status": "green",
+      "recordedAt": "2026-12-08T21:06:54.856Z"
+    },
+    {
+      "id": "rd-60",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 128,
+      "turbidityNtu": 0.6,
+      "status": "green",
+      "recordedAt": "2026-12-08T22:06:54.856Z"
+    },
+    {
+      "id": "rd-61",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 135,
+      "turbidityNtu": 0.6,
+      "status": "green",
+      "recordedAt": "2026-12-08T23:06:54.856Z"
+    },
+    {
+      "id": "rd-62",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 142,
+      "turbidityNtu": 0.7,
+      "status": "green",
+      "recordedAt": "2026-12-09T00:06:54.856Z"
+    },
+    {
+      "id": "rd-63",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 148,
+      "turbidityNtu": 0.7,
+      "status": "green",
+      "recordedAt": "2026-12-09T01:06:54.856Z"
+    },
+    {
+      "id": "rd-64",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 153,
+      "turbidityNtu": 0.7,
+      "status": "green",
+      "recordedAt": "2026-12-09T02:06:54.856Z"
+    },
+    {
+      "id": "rd-65",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 154,
+      "turbidityNtu": 0.6,
+      "status": "green",
+      "recordedAt": "2026-12-09T03:06:54.856Z"
+    },
+    {
+      "id": "rd-66",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 152,
+      "turbidityNtu": 0.5,
+      "status": "green",
+      "recordedAt": "2026-12-09T04:06:54.856Z"
+    },
+    {
+      "id": "rd-67",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 148,
+      "turbidityNtu": 0.5,
+      "status": "green",
+      "recordedAt": "2026-12-09T05:06:54.856Z"
+    },
+    {
+      "id": "rd-68",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 141,
+      "turbidityNtu": 0.6,
+      "status": "green",
+      "recordedAt": "2026-12-09T06:06:54.856Z"
+    },
+    {
+      "id": "rd-69",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 134,
+      "turbidityNtu": 0.6,
+      "status": "green",
+      "recordedAt": "2026-12-09T07:06:54.856Z"
+    },
+    {
+      "id": "rd-70",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 128,
+      "turbidityNtu": 0.7,
+      "status": "green",
+      "recordedAt": "2026-12-09T08:06:54.856Z"
+    },
+    {
+      "id": "rd-71",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 123,
+      "turbidityNtu": 0.7,
+      "status": "green",
+      "recordedAt": "2026-12-09T09:06:54.856Z"
+    },
+    {
+      "id": "rd-72",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 122,
+      "turbidityNtu": 0.7,
+      "status": "green",
+      "recordedAt": "2026-12-09T10:06:54.856Z"
+    },
+    {
+      "id": "rd-73",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 124,
+      "turbidityNtu": 0.6,
+      "status": "green",
+      "recordedAt": "2026-12-09T11:06:54.856Z"
+    },
+    {
+      "id": "rd-74",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 128,
+      "turbidityNtu": 0.5,
+      "status": "green",
+      "recordedAt": "2026-12-09T12:06:54.856Z"
+    },
+    {
+      "id": "rd-75",
+      "coolerId": "cooler-b-gf",
+      "tdsPpm": 135,
+      "turbidityNtu": 0.5,
+      "status": "green",
+      "recordedAt": "2026-12-09T13:06:54.856Z"
+    },
+    {
+      "id": "rd-76",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 275,
+      "turbidityNtu": 0.9,
+      "status": "green",
+      "recordedAt": "2026-12-08T13:06:54.856Z"
+    },
+    {
+      "id": "rd-77",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 280,
+      "turbidityNtu": 1.1,
+      "status": "yellow",
+      "recordedAt": "2026-12-08T14:06:54.856Z"
+    },
+    {
+      "id": "rd-78",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 285,
+      "turbidityNtu": 1.2,
+      "status": "yellow",
+      "recordedAt": "2026-12-08T15:06:54.856Z"
+    },
+    {
+      "id": "rd-79",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 290,
+      "turbidityNtu": 0.9,
+      "status": "green",
+      "recordedAt": "2026-12-08T16:06:54.856Z"
+    },
+    {
+      "id": "rd-80",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 295,
+      "turbidityNtu": 1.1,
+      "status": "yellow",
+      "recordedAt": "2026-12-08T17:06:54.856Z"
+    },
+    {
+      "id": "rd-81",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 300,
+      "turbidityNtu": 1.2,
+      "status": "yellow",
+      "recordedAt": "2026-12-08T18:06:54.856Z"
+    },
+    {
+      "id": "rd-82",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 305,
+      "turbidityNtu": 0.9,
+      "status": "yellow",
+      "recordedAt": "2026-12-08T19:06:54.856Z"
+    },
+    {
+      "id": "rd-83",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 310,
+      "turbidityNtu": 1.1,
+      "status": "yellow",
+      "recordedAt": "2026-12-08T20:06:54.856Z"
+    },
+    {
+      "id": "rd-84",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 315,
+      "turbidityNtu": 1.2,
+      "status": "yellow",
+      "recordedAt": "2026-12-08T21:06:54.856Z"
+    },
+    {
+      "id": "rd-85",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 320,
+      "turbidityNtu": 0.9,
+      "status": "yellow",
+      "recordedAt": "2026-12-08T22:06:54.856Z"
+    },
+    {
+      "id": "rd-86",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 325,
+      "turbidityNtu": 1.1,
+      "status": "yellow",
+      "recordedAt": "2026-12-08T23:06:54.856Z"
+    },
+    {
+      "id": "rd-87",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 330,
+      "turbidityNtu": 1.2,
+      "status": "yellow",
+      "recordedAt": "2026-12-09T00:06:54.856Z"
+    },
+    {
+      "id": "rd-88",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 335,
+      "turbidityNtu": 0.9,
+      "status": "yellow",
+      "recordedAt": "2026-12-09T01:06:54.856Z"
+    },
+    {
+      "id": "rd-89",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 340,
+      "turbidityNtu": 1.1,
+      "status": "yellow",
+      "recordedAt": "2026-12-09T02:06:54.856Z"
+    },
+    {
+      "id": "rd-90",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 345,
+      "turbidityNtu": 1.2,
+      "status": "yellow",
+      "recordedAt": "2026-12-09T03:06:54.856Z"
+    },
+    {
+      "id": "rd-91",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 350,
+      "turbidityNtu": 0.9,
+      "status": "yellow",
+      "recordedAt": "2026-12-09T04:06:54.856Z"
+    },
+    {
+      "id": "rd-92",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 355,
+      "turbidityNtu": 1.1,
+      "status": "yellow",
+      "recordedAt": "2026-12-09T05:06:54.856Z"
+    },
+    {
+      "id": "rd-93",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 360,
+      "turbidityNtu": 1.2,
+      "status": "yellow",
+      "recordedAt": "2026-12-09T06:06:54.856Z"
+    },
+    {
+      "id": "rd-94",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 420,
+      "turbidityNtu": 2.8,
+      "status": "yellow",
+      "recordedAt": "2026-12-09T07:06:54.856Z"
+    },
+    {
+      "id": "rd-95",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 450,
+      "turbidityNtu": 3.5,
+      "status": "yellow",
+      "recordedAt": "2026-12-09T08:06:54.856Z"
+    },
+    {
+      "id": "rd-96",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 480,
+      "turbidityNtu": 4.2,
+      "status": "yellow",
+      "recordedAt": "2026-12-09T09:06:54.856Z"
+    },
+    {
+      "id": "rd-97",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 575,
+      "turbidityNtu": 5.6,
+      "status": "red",
+      "recordedAt": "2026-12-09T10:06:54.856Z"
+    },
+    {
+      "id": "rd-98",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 597,
+      "turbidityNtu": 6,
+      "status": "red",
+      "recordedAt": "2026-12-09T11:06:54.856Z"
+    },
+    {
+      "id": "rd-99",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 619,
+      "turbidityNtu": 6.4,
+      "status": "red",
+      "recordedAt": "2026-12-09T12:06:54.856Z"
+    },
+    {
+      "id": "rd-100",
+      "coolerId": "cooler-mess",
+      "tdsPpm": 641,
+      "turbidityNtu": 6.8,
+      "status": "red",
+      "recordedAt": "2026-12-09T13:06:54.856Z"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alt-1",
+      "coolerId": "cooler-a-2f",
+      "coolerName": "Hostel Block A – 2nd Floor",
+      "severity": "yellow",
+      "status": "open",
+      "recipient": "Hostel Facility / Maintenance Admin",
+      "message": "Elevated TDS (391 ppm > 300 ppm) · Elevated Turbidity (2.1 NTU > 1.0 NTU)",
+      "tdsPpm": 391,
+      "turbidityNtu": 2.1,
+      "createdAt": "2026-12-09T13:06:54.856Z",
+      "updatedAt": "2026-12-09T13:06:54.856Z",
+      "resolvedAt": null,
+      "resolvedBy": null,
+      "resolutionNote": null
+    },
+    {
+      "id": "alt-2",
+      "coolerId": "cooler-mess",
+      "coolerName": "Mess Hall Cooler",
+      "severity": "red",
+      "status": "open",
+      "recipient": "Hostel Facility / Maintenance Admin",
+      "message": "Critical TDS (641 ppm > 500 ppm) · Critical Turbidity (6.8 NTU > 5.0 NTU)",
+      "tdsPpm": 641,
+      "turbidityNtu": 6.8,
+      "createdAt": "2026-12-09T13:06:54.856Z",
+      "updatedAt": "2026-12-09T13:06:54.856Z",
+      "resolvedAt": null,
+      "resolvedBy": null,
+      "resolutionNote": null
+    },
+    {
+      "id": "alt-3",
+      "coolerId": "cooler-b-gf",
+      "coolerName": "Hostel Block B – Ground Floor",
+      "severity": "yellow",
+      "status": "resolved",
+      "recipient": "Hostel Facility / Maintenance Admin",
+      "message": "Elevated TDS (348 ppm > 300 ppm) · Elevated Turbidity (1.4 NTU > 1.0 NTU)",
+      "tdsPpm": 348,
+      "turbidityNtu": 1.4,
+      "createdAt": "2026-12-01T13:06:54.856Z",
+      "updatedAt": "2026-12-01T13:06:54.856Z",
+      "resolvedAt": "2026-12-01T13:06:54.856Z",
+      "resolvedBy": "Hostel Facility / Maintenance Admin",
+      "resolutionNote": "Replaced sediment & RO pre-filter cartridge"
+    }
+  ],
+  "maintenanceLogs": [
+    {
+      "id": "log-1",
+      "coolerId": "cooler-b-gf",
+      "coolerName": "Hostel Block B – Ground Floor",
+      "action": "Filter Serviced & Cartridge Replaced",
+      "performedBy": "Hostel Facility / Maintenance Admin",
+      "performedAt": "2026-12-01T13:06:54.856Z",
+      "alertId": "alt-3"
+    }
+  ]
+}
